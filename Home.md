@@ -6,7 +6,7 @@ Source website: https://ntaexam.net/
 
 <img width="697" height="166" alt="image" src="https://github.com/user-attachments/assets/a9e07c2a-0bc0-4d2b-b2b1-1b2e5f1c0115" />
 
-[VIT JEE ](https://ntaexam.net/viteee-2026/)
+[VIT](https://ntaexam.net/viteee-2026/)
 
 The registration process for VITEEE 2026 will begin from 1st week of December 2026.
 The last date for submission of application form will be last week of March 2026
